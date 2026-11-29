@@ -56,7 +56,7 @@ dependencies {
     // Jackson 2.21 is LTS: https://github.com/FasterXML/jackson/wiki/Jackson-Releases - Open at least until end of January 2028
     implementation 'com.fasterxml.jackson.core:jackson-core:2.21.9'
     implementation 'com.fasterxml.jackson.core:jackson-databind:2.21.9'
-    implementation 'com.fasterxml.jackson.core:jackson-annotations:2.21'
+    implementation 'com.fasterxml.jackson.core:jackson-annotations:2.23'
     implementation 'com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.21.9'
     // there is now v5, https://hc.apache.org/httpcomponents-client-5.6.x/migration-guide/migration-to-classic.html
     // org.apache.httpcomponents.client5:httpclient5
