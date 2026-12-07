@@ -48,7 +48,7 @@ sourceSets {
 dependencies {
     implementation 'org.apache.tomcat:tomcat-servlet-api:10.1.62'
     implementation 'org.apache.commons:commons-lang3:3.22.0'
-    implementation 'org.apache.velocity:velocity-engine-core:2.4.1'
+    implementation 'org.apache.velocity:velocity-engine-core:2.5'
     implementation 'org.apache.commons:commons-text:1.15.0'
     implementation 'org.slf4j:slf4j-api:2.0.20'
     implementation 'co.elastic.logging:logback-ecs-encoder:1.8.0'
